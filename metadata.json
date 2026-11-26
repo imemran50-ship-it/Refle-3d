@@ -1,0 +1,6 @@
+{
+  "name": "Mk-18 Armory 3D Build Studio",
+  "description": "Photorealistic 3D procedural rifle assembly film and interactive armorer workbench built with Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
